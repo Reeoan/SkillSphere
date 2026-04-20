@@ -1,0 +1,4 @@
+node_modules/
+.env
+skillsphere-frontend/node_modules/
+skillsphere-frontend/build/
